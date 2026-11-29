@@ -1,0 +1,166 @@
+{
+  "WALC": [
+    {
+      "name": "Centennial Station",
+      "floor": "1st floor",
+      "real_location": true,
+      "description": "Cafe on the first floor with sandwiches, soups, bakery items, and coffee.",
+      "menu": [
+        {"name": "Egg and Cheese Breakfast Sandwich", "price": 5.49, "prep_minutes": 6},
+        {"name": "Turkey and Swiss Sandwich", "price": 7.99, "prep_minutes": 5},
+        {"name": "Tomato Basil Soup", "price": 4.99, "prep_minutes": 3},
+        {"name": "Chicken Noodle Soup", "price": 4.99, "prep_minutes": 3},
+        {"name": "Butter Croissant", "price": 2.99, "prep_minutes": 1},
+        {"name": "Chocolate Chip Cookie", "price": 2.29, "prep_minutes": 1},
+        {"name": "Fresh Brewed Coffee", "price": 2.49, "prep_minutes": 1},
+        {"name": "Iced Latte", "price": 4.29, "prep_minutes": 3},
+        {"name": "Strawberry Banana Smoothie", "price": 5.49, "prep_minutes": 4}
+      ]
+    }
+  ],
+
+  "Hicks": [
+    {
+      "name": "Undergrounds Cafe",
+      "floor": "Basement",
+      "real_location": true,
+      "description": "Coffee and snack cafe downstairs in the Hicks Undergraduate Library.",
+      "menu": [
+        {"name": "Drip Coffee", "price": 2.25, "prep_minutes": 1},
+        {"name": "Caffe Latte", "price": 4.25, "prep_minutes": 3},
+        {"name": "Chai Latte", "price": 4.50, "prep_minutes": 3},
+        {"name": "Hot Chocolate", "price": 3.25, "prep_minutes": 2},
+        {"name": "Blueberry Muffin", "price": 3.25, "prep_minutes": 1},
+        {"name": "Bagel with Cream Cheese", "price": 3.75, "prep_minutes": 2},
+        {"name": "Turkey Club Sandwich", "price": 7.25, "prep_minutes": 5},
+        {"name": "Pretzel Bites", "price": 3.99, "prep_minutes": 3}
+      ]
+    }
+  ],
+
+  "PMU": [
+    {
+      "name": "Starbucks",
+      "floor": "1st floor",
+      "real_location": true,
+      "description": "Coffee, tea, and pastries in the Purdue Memorial Union.",
+      "menu": [
+        {"name": "Caffe Latte", "price": 4.95, "prep_minutes": 4},
+        {"name": "Cold Brew", "price": 4.45, "prep_minutes": 3},
+        {"name": "Caramel Frappuccino", "price": 5.95, "prep_minutes": 5},
+        {"name": "Chai Tea Latte", "price": 4.75, "prep_minutes": 4},
+        {"name": "Butter Croissant", "price": 3.75, "prep_minutes": 2},
+        {"name": "Blueberry Muffin", "price": 3.45, "prep_minutes": 1}
+      ]
+    },
+    {
+      "name": "Choolaah Indian BBQ",
+      "floor": "Ground floor",
+      "real_location": true,
+      "description": "Casual Indian food in the Atlas Family Marketplace.",
+      "menu": [
+        {"name": "Chicken Tikka Masala Bowl", "price": 10.99, "prep_minutes": 8},
+        {"name": "Paneer Masala Bowl", "price": 10.49, "prep_minutes": 8},
+        {"name": "Samosas (2)", "price": 4.99, "prep_minutes": 5},
+        {"name": "Garlic Naan", "price": 2.99, "prep_minutes": 3},
+        {"name": "Mango Lassi", "price": 4.49, "prep_minutes": 2}
+      ]
+    },
+    {
+      "name": "Walk-On's Sports Bistreaux",
+      "floor": "Ground floor",
+      "real_location": true,
+      "description": "Cajun-style sports bar food.",
+      "menu": [
+        {"name": "Mozzarella Logs", "price": 8.99, "prep_minutes": 9},
+        {"name": "Grown-up Grilled Cheese", "price": 10.99, "prep_minutes": 10},
+        {"name": "Boom-Boom Shrimp Po'boy", "price": 13.49, "prep_minutes": 12},
+        {"name": "Beignets", "price": 6.99, "prep_minutes": 7},
+        {"name": "Krispy Kreme Bread Pudding", "price": 6.49, "prep_minutes": 6}
+      ]
+    },
+    {
+      "name": "KNOW Eatery",
+      "floor": "Ground floor",
+      "real_location": true,
+      "description": "An allergen-free kitchen: no gluten, dairy, nuts, soy, sesame, or animal products.",
+      "menu": [
+        {"name": "Veggie Tacos (2)", "price": 9.49, "prep_minutes": 7},
+        {"name": "Plant Burger", "price": 11.49, "prep_minutes": 9},
+        {"name": "Tomato Soup", "price": 5.99, "prep_minutes": 4},
+        {"name": "Baked Cookie", "price": 3.49, "prep_minutes": 1},
+        {"name": "Fruit Smoothie", "price": 5.99, "prep_minutes": 4}
+      ]
+    },
+    {
+      "name": "Sushi Boss",
+      "floor": "Ground floor",
+      "real_location": true,
+      "description": "Sushi rolls and sides.",
+      "menu": [
+        {"name": "Boss's Special Roll", "price": 12.99, "prep_minutes": 10},
+        {"name": "California Roll", "price": 8.99, "prep_minutes": 7},
+        {"name": "Spicy Tuna Roll", "price": 9.99, "prep_minutes": 8},
+        {"name": "Edamame", "price": 4.49, "prep_minutes": 3},
+        {"name": "Miso Soup", "price": 3.49, "prep_minutes": 2}
+      ]
+    }
+  ],
+
+  "Stewart Center": [
+    {
+      "name": "Boilermaker Market",
+      "floor": "1st floor",
+      "real_location": true,
+      "description": "Grab-and-go market in Stewart Center.",
+      "menu": [
+        {"name": "Turkey Wrap", "price": 6.99, "prep_minutes": 3},
+        {"name": "Garden Salad", "price": 6.49, "prep_minutes": 3},
+        {"name": "Fresh Fruit Cup", "price": 3.99, "prep_minutes": 1},
+        {"name": "Yogurt Parfait", "price": 4.29, "prep_minutes": 1},
+        {"name": "Granola Bar", "price": 1.99, "prep_minutes": 1},
+        {"name": "Bottled Water", "price": 1.79, "prep_minutes": 1},
+        {"name": "Iced Tea", "price": 2.49, "prep_minutes": 1},
+        {"name": "Canned Cold Brew", "price": 3.49, "prep_minutes": 1}
+      ]
+    }
+  ],
+
+  "Lawson": [
+    {
+      "name": "The Port",
+      "floor": "1st floor",
+      "real_location": true,
+      "description": "Seattle's Best coffee, baked goods, all-day breakfast, pizza, sandwiches, salads, and Freshëns smoothies.",
+      "menu": [
+        {"name": "Seattle's Best Coffee", "price": 2.49, "prep_minutes": 1},
+        {"name": "Caffe Latte", "price": 4.49, "prep_minutes": 3},
+        {"name": "Egg and Cheese Breakfast Sandwich", "price": 5.49, "prep_minutes": 6},
+        {"name": "Personal Cheese Pizza", "price": 7.99, "prep_minutes": 10},
+        {"name": "Deli Turkey Sandwich", "price": 7.49, "prep_minutes": 5},
+        {"name": "Chicken Caesar Salad", "price": 7.99, "prep_minutes": 4},
+        {"name": "Freshëns Strawberry Smoothie", "price": 5.99, "prep_minutes": 4},
+        {"name": "Fresh Baked Cookie", "price": 2.29, "prep_minutes": 1}
+      ]
+    }
+  ],
+
+  "Krannert": [
+    {
+      "name": "Boilermaker Market",
+      "floor": "1st floor",
+      "real_location": false,
+      "description": "Grab-and-go market in Krannert. (Sample shop: I could not confirm this one on Purdue's pages.)",
+      "menu": [
+        {"name": "Chicken Caesar Wrap", "price": 6.99, "prep_minutes": 3},
+        {"name": "Hummus and Veggie Box", "price": 5.99, "prep_minutes": 2},
+        {"name": "Fresh Fruit Cup", "price": 3.99, "prep_minutes": 1},
+        {"name": "Chips", "price": 1.99, "prep_minutes": 1},
+        {"name": "Fresh Baked Cookie", "price": 2.29, "prep_minutes": 1},
+        {"name": "Bottled Water", "price": 1.79, "prep_minutes": 1},
+        {"name": "Energy Drink", "price": 3.29, "prep_minutes": 1},
+        {"name": "Canned Cold Brew", "price": 3.49, "prep_minutes": 1}
+      ]
+    }
+  ]
+}
