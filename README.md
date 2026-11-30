@@ -71,4 +71,4 @@ python3 -m unittest discover
 
 ## Demo
 
-Video walkthrough: _link coming soon_
+Video walkthrough: [Watch the demo on YouTube](https://youtu.be/fTUej-fA5zI)
