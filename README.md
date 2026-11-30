@@ -72,3 +72,4 @@ python3 -m unittest discover
 ## Demo
 
 Video walkthrough: [Watch the demo on YouTube](https://youtu.be/fTUej-fA5zI)
+(If there is any issue understanding the fast-spaced talking, please use subtitles.)
